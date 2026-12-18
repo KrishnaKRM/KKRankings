@@ -133,7 +133,7 @@
         </div>
         <div class="notes notes-single">
           <div class="notes-half">
-            <span class="notes-label"></span>
+            <span class="notes-label">Retired</span>
             <span id="odi-notesBatting"></span>
           </div>
         </div>
@@ -157,7 +157,7 @@
         </div>
         <div class="notes notes-single">
           <div class="notes-half">
-            <span class="notes-label"></span>
+            <span class="notes-label">Retired / Inactive</span>
             <span id="odi-notesBowling"></span>
           </div>
         </div>
@@ -205,7 +205,7 @@
         </div>
         <div class="notes notes-single">
           <div class="notes-half">
-            <span class="notes-label"></span>
+            <span class="notes-label">Retired / Inactive</span>
             <span id="wodi-notesBowling"></span>
           </div>
         </div>
@@ -218,7 +218,8 @@
   <!-- ============================================================ -->
   <!-- SECTION 3: Indian Domestic Team Rankings                      -->
   <!-- Each panel is filled in automatically at load time by         -->
-  <!-- fetching ranji.html / vijay-hazare.html / smat.html — edit    -->
+  <!-- fetching ranji.html / vijay-hazare.html / smat.html /         -->
+  <!-- senior-womens-t20.html / senior-womens-odi.html — edit    -->
   <!-- rankings by editing THOSE files, not this one.                -->
   <!-- ============================================================ -->
   <div class="section" id="section-domestic">
@@ -228,6 +229,7 @@
       <button class="subtab-btn" data-tab="vijay-hazare">Vijay Hazare Trophy</button>
       <button class="subtab-btn" data-tab="smat">Syed Mushtaq Ali Trophy</button>
       <button class="subtab-btn" data-tab="senior-womens-t20">Senior Women's T20</button>
+      <button class="subtab-btn" data-tab="senior-womens-odi">Senior Women's One Day</button>
     </div>
 
     <div class="domestic-page-body" style="min-height:0;padding:24px 18px 44px;">
@@ -235,6 +237,7 @@
       <div class="format-panel" id="domestic-panel-vijay-hazare"><div id="domesticboard-vijay-hazare"></div></div>
       <div class="format-panel" id="domestic-panel-smat"><div id="domesticboard-smat"></div></div>
       <div class="format-panel" id="domestic-panel-senior-womens-t20"><div id="domesticboard-senior-womens-t20"></div></div>
+      <div class="format-panel" id="domestic-panel-senior-womens-odi"><div id="domesticboard-senior-womens-odi"></div></div>
     </div>
   </div>
 
@@ -256,7 +259,7 @@
     </div>
   </div>
 
-  <div class="site-footer">#KKRankings</div>
+  <div class="site-footer">KK's Rankings · Updated monthly · #KKRankings</div>
 
 <script src="rankings.js"></script>
 <script src="team-rankings.js"></script>
@@ -342,6 +345,7 @@ loadTable("ranji.html",        data => renderDomesticBoard("domesticboard-ranji"
 loadTable("vijay-hazare.html", data => renderDomesticBoard("domesticboard-vijay-hazare", data),  "domestic-panel-vijay-hazare");
 loadTable("smat.html",         data => renderDomesticBoard("domesticboard-smat", data),          "domestic-panel-smat");
 loadTable("senior-womens-t20.html", data => renderDomesticBoard("domesticboard-senior-womens-t20", data), "domestic-panel-senior-womens-t20");
+loadTable("senior-womens-odi.html", data => renderDomesticBoard("domesticboard-senior-womens-odi", data), "domestic-panel-senior-womens-odi");
 
 // Others (ledger theme)
 loadTable("blast.html", data => renderDomesticBoard("domesticboard-blast", data), "others-panel-blast");
